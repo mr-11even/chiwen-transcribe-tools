@@ -1,0 +1,1457 @@
+{
+  "version": "1.0",
+  "description": "齿问转录纠错字典 - 口腔医学专业术语",
+  "last_updated": "2026-04-08",
+  "corrections": [
+    {
+      "wrong": "银沟",
+      "correct": "龈沟",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银钩",
+      "correct": "龈沟",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "盈沟",
+      "correct": "龈沟",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "匀勾类",
+      "correct": "龈沟内",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "匀圆下",
+      "correct": "龈缘下",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银沟类",
+      "correct": "龈沟内",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银沟内",
+      "correct": "龈沟内",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙银元",
+      "correct": "牙龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "芽银元",
+      "correct": "牙龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙银圆",
+      "correct": "牙龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "芽营园",
+      "correct": "牙龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "芽营缘",
+      "correct": "牙龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银元下",
+      "correct": "龈缘下",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银垣下",
+      "correct": "龈缘下",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营园下",
+      "correct": "龈缘下",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银沿下",
+      "correct": "龈缘下",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银元",
+      "correct": "龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银圆",
+      "correct": "龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银垣",
+      "correct": "龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营园",
+      "correct": "龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银沿",
+      "correct": "龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营缘",
+      "correct": "龈缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营下",
+      "correct": "龈下",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "芽营",
+      "correct": "牙龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "芽体",
+      "correct": "牙体",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "芽周",
+      "correct": "牙周",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙银",
+      "correct": "牙龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "尖台",
+      "correct": "肩台",
+      "category": "general"
+    },
+    {
+      "wrong": "肩胎",
+      "correct": "肩台",
+      "category": "general"
+    },
+    {
+      "wrong": "临时罐",
+      "correct": "临时冠",
+      "category": "general"
+    },
+    {
+      "wrong": "灵石罐",
+      "correct": "临时冠",
+      "category": "general"
+    },
+    {
+      "wrong": "灵石牙",
+      "correct": "临时牙",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "导凹",
+      "correct": "倒凹",
+      "category": "general"
+    },
+    {
+      "wrong": "官方走",
+      "correct": "冠方走",
+      "category": "general"
+    },
+    {
+      "wrong": "官方的",
+      "correct": "冠方的",
+      "category": "general"
+    },
+    {
+      "wrong": "灌布的",
+      "correct": "冠方的",
+      "category": "general"
+    },
+    {
+      "wrong": "惯方的",
+      "correct": "冠方的",
+      "category": "general"
+    },
+    {
+      "wrong": "惯方",
+      "correct": "冠方",
+      "category": "general"
+    },
+    {
+      "wrong": "跟方",
+      "correct": "根方",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "血磷块",
+      "correct": "血凝块",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "血淋块",
+      "correct": "血凝块",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "血银块",
+      "correct": "血凝块",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "雪林块",
+      "correct": "血凝块",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "结地组织",
+      "correct": "结缔组织",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "结粒组织",
+      "correct": "结缔组织",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "水门厅",
+      "correct": "水门汀",
+      "category": "material"
+    },
+    {
+      "wrong": "自灵树脂",
+      "correct": "自凝树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "自淋树脂",
+      "correct": "自凝树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "自灵数字",
+      "correct": "自凝树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "自灵重称",
+      "correct": "自凝重衬",
+      "category": "general"
+    },
+    {
+      "wrong": "自淋数字",
+      "correct": "自凝树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "内罐",
+      "correct": "内冠",
+      "category": "general"
+    },
+    {
+      "wrong": "泪罐",
+      "correct": "内冠",
+      "category": "general"
+    },
+    {
+      "wrong": "穿银角度",
+      "correct": "穿龈角度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "穿营角度",
+      "correct": "穿龈角度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "反应角度",
+      "correct": "穿龈角度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "官方走",
+      "correct": "冠方走",
+      "category": "general"
+    },
+    {
+      "wrong": "流体数字",
+      "correct": "流体树脂",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "存测",
+      "correct": "唇侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "蚊侧",
+      "correct": "唇侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "纯测",
+      "correct": "唇侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "匣侧",
+      "correct": "颊侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "夹侧",
+      "correct": "颊侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "铃面",
+      "correct": "邻面",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银面",
+      "correct": "邻面",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "舌测",
+      "correct": "舌侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "臀侧",
+      "correct": "唇侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "瓶银",
+      "correct": "平龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "平匀",
+      "correct": "平龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "取坏",
+      "correct": "龋坏",
+      "category": "general"
+    },
+    {
+      "wrong": "背牙",
+      "correct": "备牙",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "背到",
+      "correct": "备到",
+      "category": "procedure"
+    },
+    {
+      "wrong": "背完",
+      "correct": "备完",
+      "category": "procedure"
+    },
+    {
+      "wrong": "被牙会被",
+      "correct": "备牙会备",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "背的很",
+      "correct": "备的很",
+      "category": "procedure"
+    },
+    {
+      "wrong": "重蹭",
+      "correct": "重衬",
+      "category": "general"
+    },
+    {
+      "wrong": "重称",
+      "correct": "重衬",
+      "category": "general"
+    },
+    {
+      "wrong": "翻拌",
+      "correct": "翻瓣",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "口径",
+      "correct": "口镜",
+      "category": "tool"
+    },
+    {
+      "wrong": "直击",
+      "correct": "直机",
+      "category": "tool"
+    },
+    {
+      "wrong": "直积",
+      "correct": "直机",
+      "category": "tool"
+    },
+    {
+      "wrong": "三梦公司",
+      "correct": "3M公司",
+      "category": "material"
+    },
+    {
+      "wrong": "三盟公司",
+      "correct": "3M公司",
+      "category": "material"
+    },
+    {
+      "wrong": "SAMON",
+      "correct": "3M",
+      "category": "material"
+    },
+    {
+      "wrong": "三蒙的",
+      "correct": "3M的",
+      "category": "material"
+    },
+    {
+      "wrong": "磁针器",
+      "correct": "持针器",
+      "category": "tool"
+    },
+    {
+      "wrong": "卵组织",
+      "correct": "软组织",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "浆中心",
+      "correct": "加工中心",
+      "category": "general"
+    },
+    {
+      "wrong": "浆厂",
+      "correct": "加工厂",
+      "category": "general"
+    },
+    {
+      "wrong": "疆中心",
+      "correct": "加工中心",
+      "category": "general"
+    },
+    {
+      "wrong": "外美",
+      "correct": "爱美",
+      "category": "material"
+    },
+    {
+      "wrong": "艾美",
+      "correct": "爱美",
+      "category": "material"
+    },
+    {
+      "wrong": "瑞浩",
+      "correct": "瑞皓",
+      "category": "material"
+    },
+    {
+      "wrong": "锐号",
+      "correct": "瑞皓",
+      "category": "material"
+    },
+    {
+      "wrong": "PMA数字",
+      "correct": "PMMA树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "PMA树脂",
+      "correct": "PMMA树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "绣下去",
+      "correct": "修下去",
+      "category": "general"
+    },
+    {
+      "wrong": "绣薄",
+      "correct": "修薄",
+      "category": "general"
+    },
+    {
+      "wrong": "施工学宽度",
+      "correct": "生物学宽度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "动物穴宽度",
+      "correct": "生物学宽度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "进物学宽度",
+      "correct": "生物学宽度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "甲基硅丸",
+      "correct": "甲基硅烷",
+      "category": "material"
+    },
+    {
+      "wrong": "牙钥",
+      "correct": "牙釉质",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "切断箱",
+      "correct": "切端向",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "切断开",
+      "correct": "切端开",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "育合",
+      "correct": "愈合",
+      "category": "general"
+    },
+    {
+      "wrong": "凝固泪",
+      "correct": "龈沟内",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "迎上",
+      "correct": "龈上",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "飞薄",
+      "correct": "吹薄",
+      "category": "procedure"
+    },
+    {
+      "wrong": "印象超出",
+      "correct": "影响操作",
+      "category": "general"
+    },
+    {
+      "wrong": "很硬上操作",
+      "correct": "很影响操作",
+      "category": "general"
+    },
+    {
+      "wrong": "PUPT",
+      "correct": "BOPT",
+      "category": "material"
+    },
+    {
+      "wrong": "侧针",
+      "correct": "车针",
+      "category": "tool"
+    },
+    {
+      "wrong": "结核上皮",
+      "correct": "结合上皮",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "灵石罐",
+      "correct": "临时冠",
+      "category": "general"
+    },
+    {
+      "wrong": "灵石牙",
+      "correct": "临时牙",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙铁",
+      "correct": "牙体",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "肩胎",
+      "correct": "肩台",
+      "category": "general"
+    },
+    {
+      "wrong": "牙罐",
+      "correct": "牙冠",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "全罐罐",
+      "correct": "全锆冠",
+      "category": "material"
+    },
+    {
+      "wrong": "全膏罐",
+      "correct": "全锆冠",
+      "category": "material"
+    },
+    {
+      "wrong": "氧化膏罐",
+      "correct": "氧化锆冠",
+      "category": "material"
+    },
+    {
+      "wrong": "氧化膏全膏罐",
+      "correct": "氧化锆全锆冠",
+      "category": "material"
+    },
+    {
+      "wrong": "零食罐",
+      "correct": "临时冠",
+      "category": "general"
+    },
+    {
+      "wrong": "全告的",
+      "correct": "全锆的",
+      "category": "material"
+    },
+    {
+      "wrong": "全告没",
+      "correct": "全锆没",
+      "category": "material"
+    },
+    {
+      "wrong": "罐修复",
+      "correct": "冠修复",
+      "category": "procedure"
+    },
+    {
+      "wrong": "罐的边缘",
+      "correct": "冠的边缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "带罐前",
+      "correct": "戴冠前",
+      "category": "procedure"
+    },
+    {
+      "wrong": "粘罐",
+      "correct": "粘冠",
+      "category": "procedure"
+    },
+    {
+      "wrong": "戴牙罐",
+      "correct": "戴牙冠",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银河罐",
+      "correct": "龈下冠",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "排银膏",
+      "correct": "排龈膏",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "排银线",
+      "correct": "排龈线",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "排银",
+      "correct": "排龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "排行膏",
+      "correct": "排龈膏",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "薄银",
+      "correct": "薄龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "厚银",
+      "correct": "厚龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "龈沟类",
+      "correct": "龈沟内",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营购类",
+      "correct": "龈沟内",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "素质悬突",
+      "correct": "树脂悬突",
+      "category": "material"
+    },
+    {
+      "wrong": "自灵素质",
+      "correct": "自凝树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "自宁素子",
+      "correct": "自凝树脂",
+      "category": "material"
+    },
+    {
+      "wrong": "流体素质",
+      "correct": "流体树脂",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "竖子给它充填",
+      "correct": "树脂给它充填",
+      "category": "material"
+    },
+    {
+      "wrong": "竖直水门钉",
+      "correct": "树脂水门汀",
+      "category": "material"
+    },
+    {
+      "wrong": "竖直改良型",
+      "correct": "树脂改良型",
+      "category": "material"
+    },
+    {
+      "wrong": "玻尼尼子",
+      "correct": "玻璃离子",
+      "category": "material"
+    },
+    {
+      "wrong": "玻尼陶瓷",
+      "correct": "玻璃陶瓷",
+      "category": "material"
+    },
+    {
+      "wrong": "氧化告",
+      "correct": "氧化锆",
+      "category": "material"
+    },
+    {
+      "wrong": "试面词",
+      "correct": "饰面瓷",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "试面瓷",
+      "correct": "饰面瓷",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "正面瓷",
+      "correct": "饰面瓷",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "上诱",
+      "correct": "上釉",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "右叶",
+      "correct": "釉液",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "三蒙",
+      "correct": "3M",
+      "category": "material"
+    },
+    {
+      "wrong": "三梦",
+      "correct": "3M",
+      "category": "material"
+    },
+    {
+      "wrong": "三猛",
+      "correct": "3M",
+      "category": "material"
+    },
+    {
+      "wrong": "三峰",
+      "correct": "3M",
+      "category": "material"
+    },
+    {
+      "wrong": "三盟",
+      "correct": "3M",
+      "category": "material"
+    },
+    {
+      "wrong": "SAMON",
+      "correct": "3M",
+      "category": "material"
+    },
+    {
+      "wrong": "养爱迪特",
+      "correct": "爱迪特",
+      "category": "material"
+    },
+    {
+      "wrong": "爱迪特炫彩",
+      "correct": "爱迪特绚彩",
+      "category": "material"
+    },
+    {
+      "wrong": "耗尺",
+      "correct": "皓齿",
+      "category": "material"
+    },
+    {
+      "wrong": "穿隐角度",
+      "correct": "穿龈角度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "穿银",
+      "correct": "穿龈",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "翻译角度",
+      "correct": "穿龈角度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "冠延长",
+      "correct": "冠延长",
+      "category": "procedure"
+    },
+    {
+      "wrong": "灌一层",
+      "correct": "冠延长",
+      "category": "procedure"
+    },
+    {
+      "wrong": "龙种",
+      "correct": "脓肿",
+      "category": "general"
+    },
+    {
+      "wrong": "特浮龙膜",
+      "correct": "特氟龙膜",
+      "category": "material"
+    },
+    {
+      "wrong": "牙印出现",
+      "correct": "牙龈出现",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "锯缩",
+      "correct": "聚羧",
+      "category": "general"
+    },
+    {
+      "wrong": "背道",
+      "correct": "备到",
+      "category": "procedure"
+    },
+    {
+      "wrong": "背个牙",
+      "correct": "备个牙",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "背的很",
+      "correct": "备的很",
+      "category": "procedure"
+    },
+    {
+      "wrong": "背着有",
+      "correct": "备着有",
+      "category": "procedure"
+    },
+    {
+      "wrong": "背了肩台",
+      "correct": "备了肩台",
+      "category": "procedure"
+    },
+    {
+      "wrong": "背的不好",
+      "correct": "备的不好",
+      "category": "procedure"
+    },
+    {
+      "wrong": "背得有",
+      "correct": "备得有",
+      "category": "procedure"
+    },
+    {
+      "wrong": "被肩台",
+      "correct": "备肩台",
+      "category": "procedure"
+    },
+    {
+      "wrong": "动形",
+      "correct": "洞形",
+      "category": "general"
+    },
+    {
+      "wrong": "缺省",
+      "correct": "缺损",
+      "category": "general"
+    },
+    {
+      "wrong": "隔面",
+      "correct": "𬌗面",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "橡皮上隔离",
+      "correct": "橡皮障隔离",
+      "category": "general"
+    },
+    {
+      "wrong": "橡皮杖",
+      "correct": "橡皮障",
+      "category": "general"
+    },
+    {
+      "wrong": "结合橡皮",
+      "correct": "结合上皮",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "信用学宽度",
+      "correct": "生物学宽度",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "月变量",
+      "correct": "预备量",
+      "category": "procedure"
+    },
+    {
+      "wrong": "商费",
+      "correct": "加工费",
+      "category": "general"
+    },
+    {
+      "wrong": "笔色照",
+      "correct": "比色照",
+      "category": "general"
+    },
+    {
+      "wrong": "负整造",
+      "correct": "复诊照",
+      "category": "general"
+    },
+    {
+      "wrong": "复整",
+      "correct": "复诊",
+      "category": "general"
+    },
+    {
+      "wrong": "纯侧关",
+      "correct": "唇侧观",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "口嗓",
+      "correct": "口扫",
+      "category": "general"
+    },
+    {
+      "wrong": "浆单",
+      "correct": "加工单",
+      "category": "general"
+    },
+    {
+      "wrong": "交通厂",
+      "correct": "加工厂",
+      "category": "general"
+    },
+    {
+      "wrong": "交通费",
+      "correct": "加工费",
+      "category": "general"
+    },
+    {
+      "wrong": "端式用图案",
+      "correct": "酸蚀涂完",
+      "category": "procedure"
+    },
+    {
+      "wrong": "追合",
+      "correct": "堆𬌗",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "打装",
+      "correct": "打桩",
+      "category": "tool"
+    },
+    {
+      "wrong": "拆接",
+      "correct": "粘接",
+      "category": "procedure"
+    },
+    {
+      "wrong": "以旁做",
+      "correct": "椅旁做",
+      "category": "general"
+    },
+    {
+      "wrong": "领导就位",
+      "correct": "引导就位",
+      "category": "general"
+    },
+    {
+      "wrong": "牙影裂",
+      "correct": "牙隐裂",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "催干",
+      "correct": "吹干",
+      "category": "procedure"
+    },
+    {
+      "wrong": "搓出雪",
+      "correct": "搓出血",
+      "category": "general"
+    },
+    {
+      "wrong": "带牙",
+      "correct": "戴牙",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "带完牙",
+      "correct": "戴完牙",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "即使也",
+      "correct": "技师也",
+      "category": "general"
+    },
+    {
+      "wrong": "侧侧边缘",
+      "correct": "舌侧边缘",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "侧侧磨",
+      "correct": "车针磨",
+      "category": "tool"
+    },
+    {
+      "wrong": "银乳头",
+      "correct": "龈乳头",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营乳头",
+      "correct": "龈乳头",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银退缩",
+      "correct": "龈退缩",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营退缩",
+      "correct": "龈退缩",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "银瓣",
+      "correct": "龈瓣",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "营瓣",
+      "correct": "龈瓣",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙槽及",
+      "correct": "牙槽嵴",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙槽记",
+      "correct": "牙槽嵴",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙槽急",
+      "correct": "牙槽嵴",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙草急",
+      "correct": "牙槽嵴",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "牙草及",
+      "correct": "牙槽嵴",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "上河",
+      "correct": "上颌",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "下河",
+      "correct": "下颌",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "上合结节",
+      "correct": "上颌结节",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "上河结节",
+      "correct": "上颌结节",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "回突",
+      "correct": "喙突",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "汇突",
+      "correct": "喙突",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "惠突",
+      "correct": "喙突",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "覆合",
+      "correct": "覆𬌗",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "覆和",
+      "correct": "覆𬌗",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "深覆合",
+      "correct": "深覆𬌗",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "前覆合",
+      "correct": "前覆𬌗",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "开合",
+      "correct": "开𬌗",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "罐跟比",
+      "correct": "冠根比",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "罐根比",
+      "correct": "冠根比",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "鸡台",
+      "correct": "基台",
+      "category": "tool"
+    },
+    {
+      "wrong": "几台",
+      "correct": "基台",
+      "category": "tool"
+    },
+    {
+      "wrong": "愈合鸡台",
+      "correct": "愈合基台",
+      "category": "tool"
+    },
+    {
+      "wrong": "愈合几台",
+      "correct": "愈合基台",
+      "category": "tool"
+    },
+    {
+      "wrong": "刮时",
+      "correct": "刮匙",
+      "category": "tool"
+    },
+    {
+      "wrong": "刮石",
+      "correct": "刮匙",
+      "category": "tool"
+    },
+    {
+      "wrong": "刮世",
+      "correct": "刮匙",
+      "category": "tool"
+    },
+    {
+      "wrong": "螺文",
+      "correct": "螺纹",
+      "category": "general"
+    },
+    {
+      "wrong": "螺温",
+      "correct": "螺纹",
+      "category": "general"
+    },
+    {
+      "wrong": "风合",
+      "correct": "缝合",
+      "category": "procedure"
+    },
+    {
+      "wrong": "逢合",
+      "correct": "缝合",
+      "category": "procedure"
+    },
+    {
+      "wrong": "间断风合",
+      "correct": "间断缝合",
+      "category": "procedure"
+    },
+    {
+      "wrong": "签体",
+      "correct": "嵌体",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "千体",
+      "correct": "嵌体",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "欠体",
+      "correct": "嵌体",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "难中",
+      "correct": "囊肿",
+      "category": "general"
+    },
+    {
+      "wrong": "能肿",
+      "correct": "囊肿",
+      "category": "general"
+    },
+    {
+      "wrong": "囊中",
+      "correct": "囊肿",
+      "category": "general"
+    },
+    {
+      "wrong": "穿水",
+      "correct": "穿髓",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "穿随",
+      "correct": "穿髓",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "厄黏膜",
+      "correct": "腭黏膜",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "饿粘膜",
+      "correct": "腭黏膜",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "马里兰乔",
+      "correct": "马里兰桥",
+      "category": "general"
+    },
+    {
+      "wrong": "马力兰桥",
+      "correct": "马里兰桥",
+      "category": "general"
+    },
+    {
+      "wrong": "磁贴面",
+      "correct": "瓷贴面",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "次贴面",
+      "correct": "瓷贴面",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "被动猛出",
+      "correct": "被动萌出",
+      "category": "general"
+    },
+    {
+      "wrong": "被动蒙出",
+      "correct": "被动萌出",
+      "category": "general"
+    },
+    {
+      "wrong": "酸蚀",
+      "correct": "酸蚀",
+      "category": "procedure"
+    },
+    {
+      "wrong": "酸石",
+      "correct": "酸蚀",
+      "category": "procedure"
+    },
+    {
+      "wrong": "酸式",
+      "correct": "酸蚀",
+      "category": "procedure"
+    },
+    {
+      "wrong": "唇细带",
+      "correct": "唇系带",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "舌细带",
+      "correct": "舌系带",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "合面",
+      "correct": "𬌗面",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "和面",
+      "correct": "𬌗面",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "粘膜",
+      "correct": "黏膜",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "引入头",
+      "correct": "龈乳头",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "引乳头",
+      "correct": "龈乳头",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "极客种植",
+      "correct": "即刻种植",
+      "category": "procedure"
+    },
+    {
+      "wrong": "极客修复",
+      "correct": "即刻修复",
+      "category": "procedure"
+    },
+    {
+      "wrong": "极客负重",
+      "correct": "即刻负重",
+      "category": "procedure"
+    },
+    {
+      "wrong": "极客临时",
+      "correct": "即刻临时",
+      "category": "procedure"
+    },
+    {
+      "wrong": "鳞面骨",
+      "correct": "邻面骨",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "临面骨",
+      "correct": "邻面骨",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "蛇侧",
+      "correct": "舌侧",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "随腔",
+      "correct": "髓腔",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "上合",
+      "correct": "上颌",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "下合",
+      "correct": "下颌",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "极客",
+      "correct": "即刻",
+      "category": "general"
+    },
+    {
+      "wrong": "狼种",
+      "correct": "囊肿",
+      "category": "anatomy"
+    },
+    {
+      "wrong": "开随",
+      "correct": "开髓",
+      "category": "procedure"
+    },
+    {
+      "wrong": "追度",
+      "correct": "锥度",
+      "category": "general"
+    },
+    {
+      "wrong": "恶侧",
+      "correct": "腭侧",
+      "category": "anatomy"
+    }
+  ]
+}
