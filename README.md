@@ -6,10 +6,27 @@
 
 | 文件 | 作用 |
 |------|------|
-| `transcribe_video.py` | 用 faster-whisper (GPU) 转录视频/音频，自动应用字典纠错 |
+| `transcribe_video.py` | **Windows/Linux + NVIDIA GPU** — faster-whisper 转录 |
+| `transcribe_video_mac.py` | **Mac Apple Silicon (M1/M2/M3/M4)** — mlx-whisper 转录 |
 | `reprocess_raw.py` | 用最新字典重新处理已有的 `_raw.txt` 文件（不需要重跑 Whisper） |
 | `scan_suspicious_words.py` | 扫描已转录文本，发现高频可疑错字 |
-| `dental_corrections.json` | 纠错字典（核心数据，可直接编辑） |
+| `dental_corrections.json` | 纠错字典（核心数据，两端共用） |
+
+## Mac 用户安装
+
+```bash
+pip install mlx-whisper jieba
+# 国内下载模型慢的话设置镜像
+export HF_ENDPOINT=https://hf-mirror.com
+```
+
+用法：
+```bash
+python transcribe_video_mac.py "/path/to/video.mp4"
+python transcribe_video_mac.py "/path/to/courses/" -r
+```
+
+M1 Mac Mini 16GB 实测速度约 5-7x 实时（1 小时视频 9-12 分钟跑完）。
 
 ## 安装依赖
 
